@@ -1,3 +1,5 @@
+
+
 # 🦉 Beifong: Your Junk-Free, Personalized Information and Podcasts
 
 ![image](https://github.com/user-attachments/assets/b2f24f12-6f80-46fa-aa31-ee42e17765b1)
@@ -96,6 +98,7 @@ python -m playwright install
 # Navigate to the beifong directory if not already there
 cd beifong  # Skip if already in the beifong folder
 # This populates the system with sample data, curated source feeds, and assets
+# ⚠️ Note: The `databases` and `podcasts` directories must be empty, or the script will abort.
 python bootstrap_demo.py
 ```
 
